@@ -52,3 +52,9 @@ Track match precision where ground truth exists, feature-track longevity, place-
 
 ## Instructions for Codex
 Inspect the repository before making changes. Preserve existing work. Start with a runnable offline MVP and automated tests, not the entire roadmap at once. Document assumptions, architecture decisions, limitations, setup and execution commands. Prefer modular interfaces, deterministic tests and small reviewable changes. Do not fabricate benchmark results or claim successful physical robot navigation without evidence. Ask before changing the core visual-only or SLAM-free requirements. Suggested libraries, storage choices and directory names are provisional engineering defaults.
+
+## Milestone records
+Update `milestones.md` with every milestone and subsequent changes to it.
+Record what works, how to run it from the repository root, how to test it,
+expected outputs, limitations and the scope of actual validation. Keep earlier
+milestones reproducible as commands and migrations evolve.
